@@ -1,17 +1,28 @@
 ---
+import { Nav } from "@/components/Nav.tsx";
 import "@/styles/global.css";
+import Banner from "@/assets/banner.webp";
 
 const { title } = Astro.props;
 ---
 
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>{title}</title>
-  </head>
-  <body>
-    <slot />
-  </body>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+		<title>{title}</title>
+	</head>
+	<body class="flex flex-col h-screen">
+		<Nav client:load />
+
+		<img src={Banner.src} class=" object-cover rounded-none h-75 w-full ">
+
+		<div class="py-4 typeset typeset-article flex-1">
+			<slot />
+		</div>
+		<footer class="mx-0 mb-0 bg-muted p-6">
+			<a href="/">The Shire</a>
+		</footer>
+	</body>
 </html>

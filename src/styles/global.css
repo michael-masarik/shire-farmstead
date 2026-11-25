@@ -4,6 +4,20 @@
 @import "@fontsource-variable/geist";
 @import "@fontsource-variable/merriweather";
 @import "@fontsource-variable/geist-mono";
+@import "./typeset.css";
+
+:root {
+  --font-merriweather: "Merriweather Variable", serif;
+  --font-geist-mono: "Geist Mono Variable", monospace;
+}
+.typeset-article {
+  --typeset-font-body: var(--font-merriweather);
+  --typeset-font-heading: var(--font-merriweather);
+  --typeset-font-mono: var(--font-geist-mono);
+  --typeset-size: 16px;
+  --typeset-leading: 1.9;
+  --typeset-flow: 2em;
+}
 
 @custom-variant dark (&:is(.dark *));
 
@@ -79,7 +93,7 @@
   --card-foreground: oklch(0.3348 0.0178 67.157);
   --popover: oklch(0.9771 0.0074 80.7212);
   --popover-foreground: oklch(0.3348 0.0178 67.157);
-  --primary: oklch(0.6067 0.0852 135.8436);
+  --primary: oklch(0.6067 0.0852 135.8436); /*#6b8e5a*/
   --primary-foreground: oklch(0.9771 0.0074 80.7212);
   --secondary: oklch(0.9103 0.0161 73.6717);
   --secondary-foreground: oklch(0.3348 0.0178 67.157);

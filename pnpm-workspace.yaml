@@ -5,3 +5,4 @@ allowBuilds:
   sharp: true
   msw: false
   '@biomejs/biome': true
+  workerd: true

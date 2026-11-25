@@ -5,6 +5,18 @@
     "formatter": {
       "enabled": true
     }
+  },
+  "linter": {
+    "rules": {
+      "a11y": "off"
+    }
+  },
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
+  },
+  "tailwind": {
+    "stylesheet": "./src/styles/globals.css"
   }
 }
-
