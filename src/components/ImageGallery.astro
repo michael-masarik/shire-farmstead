@@ -1,0 +1,26 @@
+---
+import { Image } from "astro:assets";
+
+const modules = import.meta.glob<{ default: ImageMetadata }>(
+  "/src/assets/workshop-gallery/*.webp",
+  { eager: true },
+);
+const images = Object.entries(modules).map(([path, mod]) => ({
+  src: mod.default,
+  alt: path
+    .split("/")
+    .pop()!
+    .replace(/\.\w+$/, "")
+    .replace(/[-_]/g, " "),
+}));
+---
+
+<div class="image-grid p-4">
+  <div class="w-full h-full bg-muted items-center rounded-xl p-4">
+    <h2>A glimpse of our workshops</h2>
+  </div>
+
+  {images.map(({ src, alt }) => (
+    <Image src={src} alt={alt} />
+  ))}
+</div>

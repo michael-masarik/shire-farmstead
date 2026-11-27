@@ -204,3 +204,17 @@
   font-weight: var(--font-body-weight);
   letter-spacing: var(--font-body-tracking);
 }
+
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+gap-row: 1rem;}
+.image-grid  img {
+  width: 100%;
+  aspect-ratio: 1;
+  margin: 0px;
+  padding: 0px;
+  object-fit: cover;
+}

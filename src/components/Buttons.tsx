@@ -1,7 +1,6 @@
 import {
 	BookIcon,
 	ChevronRightIcon,
-	Info,
 	PaletteIcon,
 	StoreIcon,
 } from "lucide-react";

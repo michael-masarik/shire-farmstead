@@ -1,0 +1,76 @@
+---
+import W1 from "@/assets/w1.jpeg";
+import { PLL } from "@/components/Buttons";
+import { WorkshopFAQ } from "@/components/FAQs";
+import Layout from "@/layouts/main.astro";
+import ImageGallery from "@/components/ImageGallery.astro"
+---
+
+<Layout title="Shire Workshop">
+	<div class="px-3">
+		<h1 class="text-4xl text-center">The Shire Workshop</h1>
+		<h1 class="text-3xl mt-2 italic text-muted-foreground text-center">
+			Learning Together at the Shire
+		</h1>
+		<p>
+			There is something lovely about gathering around a table to learn a new
+			skill. Children have the pleasure of working with their hands, trying
+			something new, and discovering what they can make with practice.
+		</p>
+	</div>
+	<div>
+		<div
+			class="border p-3 rounded-md m-3 bg-card flex flex-wrap-reverse justify-center items-center gap-4"
+		>
+			<div class="min-w-1/2 flex-1">
+				<h2 class="mt-1">Our Story</h2>
+				<p>
+					The Shire Workshop began with a few classes at Plumfield Living Books
+					Library. As the program outgrew the library’s space and capacity, we
+					brought it to our family’s homestead.
+				</p>
+				<p>
+					We’re grateful for our beginnings at Plumfield and for the community
+					that helped us get started. The Shire now has room to grow as an
+					independent program, shaped by our love of handicrafts and our hopes
+					for the future.
+				</p>
+				<p>Learn more about Plumfield Living Books Library</p>
+				<PLL />
+			</div>
+
+			<img class=" max-w-100 w-full" src={W1.src} alt="">
+		</div>
+	</div>
+	<div class="p-4 grid grid-cols-1 lg:grid-cols-2 gap-4">
+		<div>
+			<h2 class="mt-1">Where We Are</h2>
+			<p>
+				At The Shire Workshop, we hope children will grow in confidence and
+				enjoy useful work as well as the finished project. Our classes are
+				inspired by the spirit of a one-room schoolhouse, where people of
+				different ages learn from one another.
+			</p>
+			<p>
+				Throughout the year, grandparents, parents, and sometimes students share
+				the skills they love in a variety of handicraft workshops.
+			</p>
+		</div>
+		<div>
+			<h2 class="mt-1">Looking Ahead</h2>
+			<p>
+				Our dream is to build an old-fashioned one-room schoolhouse on our
+				homestead. A dedicated space would give The Shire Workshop room to
+				welcome families, teach handicrafts, and offer other classes and clubs.
+			</p>
+			<p>
+				We’re grateful for the classes and friendships already here, and we look
+				forward to sharing more as our plans develop.
+			</p>
+		</div>
+	</div>
+	<div class="p-4">
+		<WorkshopFAQ client:load />
+</div>
+	<ImageGallery/>
+</Layout>
