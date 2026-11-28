@@ -8,11 +8,13 @@ import {
 
 interface Faq {
 	title: string;
+	id: number;
 	content: React.ReactNode[];
 }
 
 const workshopFaqs: Faq[] = [
 	{
+		id: 1,
 		title: "What ages do you teach?",
 		content: [
 			<p>
@@ -27,6 +29,7 @@ const workshopFaqs: Faq[] = [
 		],
 	},
 	{
+		id: 2,
 		title: "How do I enroll in a class?",
 		content: [
 			<p>
@@ -38,6 +41,7 @@ const workshopFaqs: Faq[] = [
 		],
 	},
 	{
+		id: 3,
 		title: "Who teaches the classes?",
 		content: [
 			<p>
@@ -49,6 +53,7 @@ const workshopFaqs: Faq[] = [
 		],
 	},
 	{
+		id: 4,
 		title: "I’m interested in teaching a handicraft. Can I partner with you?",
 		content: [
 			<p>
@@ -59,6 +64,7 @@ const workshopFaqs: Faq[] = [
 		],
 	},
 	{
+		id: 5,
 		title: "What are your plans for the future?",
 		content: [
 			<p>
@@ -74,7 +80,7 @@ export const WorkshopFAQ = () => (
 	<Accordion className="border rounded-md p-4 bg-card">
 		<h2>FAQs</h2>
 		{workshopFaqs.map((itm) => (
-			<AccordionItem className="border-b last:border-b-0 ">
+			<AccordionItem key={itm.id} className="border-b last:border-b-0 ">
 				<AccordionTrigger>{itm.title}</AccordionTrigger>
 				<AccordionContent>{itm.content}</AccordionContent>
 			</AccordionItem>
