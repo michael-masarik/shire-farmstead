@@ -24,9 +24,7 @@ export const Farmstand = () => (
 				</ItemMedia>
 				<ItemContent>
 					<ItemTitle>Farmstand</ItemTitle>
-					<ItemDescription>
-						Discover handmade goods and offerings from our family’s homestead.
-					</ItemDescription>
+					<ItemDescription>Handmade goods and farmstead foods</ItemDescription>
 				</ItemContent>
 				<ItemActions>
 					<ChevronRightIcon className="size-4" />
@@ -46,8 +44,7 @@ export const Workshop = () => (
 				<ItemContent>
 					<ItemTitle>Workshop</ItemTitle>
 					<ItemDescription>
-						Come learn a useful skill, make something beautiful, and enjoy the
-						company of friends.
+						Learn about our classes and workshops
 					</ItemDescription>
 				</ItemContent>
 				<ItemActions>

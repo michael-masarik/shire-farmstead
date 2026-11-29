@@ -5,6 +5,7 @@ import {
 	AccordionItem,
 	AccordionTrigger,
 } from "./ui/accordion";
+import { PLL } from "@/components/Buttons";
 
 interface Faq {
 	title: string;
@@ -15,45 +16,61 @@ interface Faq {
 const workshopFaqs: Faq[] = [
 	{
 		id: 1,
-		title: "What ages do you teach?",
+		title: "What is Plumfield Living Books Library",
 		content: [
-			<p>
-				The ages we can welcome depend on the project and the skills involved.
-				Many handicrafts require hand-eye coordination and the ability to follow
-				complex steps, so those classes usually have minimum age requirements.
-			</p>,
-			<p>
-				We also want to nurture a love of making things in younger children, so
-				we make a point of offering arts and crafts for them each semester.
-			</p>,
+			<p>Learn more about Plumfield Living Books Library</p>,
+			<div class="pb-4">
+				<PLL />
+			</div>,
 		],
 	},
 	{
 		id: 2,
-		title: "How do I enroll in a class?",
+		title: "Where are you located?",
 		content: [
 			<p>
-				Please email{" "}
-				<a href="mailto:shirefarmstead@gmail.com">shirefarmstead@gmail.com</a>{" "}
-				to ask about current enrollment opportunities and future classes. We
-				would be glad to share what is available.
+				We are located on South Chase Road in Pulaski, WI., 20 minutes Northwest
+				of Green Bay.
 			</p>,
 		],
 	},
 	{
 		id: 3,
-		title: "Who teaches the classes?",
+		title: "What kind of handicrafts classes do you teach?",
 		content: [
 			<p>
-				Our workshops are taught by skilled makers who enjoy sharing what they
-				know. Depending on the class, teachers may include grandparents,
-				parents, and sometimes students. We love seeing generations learn
-				alongside one another.
+				A wide range of tradition handcrafts for older learners as well as some
+				arts and crafts for younger learners. This includes:
 			</p>,
+			<ul class="list-disc">
+				<li>Woodworking</li>
+				<li>Leatherworking</li>
+				<li>Wood Burning</li>
+				<li>Needle Felting</li>
+				<li>Crochet</li>
+				<li>Knitting</li>
+				<li>Handsewing</li>
+				<li>Quilting</li>
+				<li>Weaving</li>
+				<li>Candle Making</li>
+				<li>Kitchen Crafts with Herbs</li>
+				<li>Embroidery</li>
+			</ul>,
 		],
 	},
 	{
 		id: 4,
+		title: "How do I register for handicraft classes?",
+		content: [
+			<p>
+				Email us at{" "}
+				<a href="mailto:shirefarmstead@gmail.com">shirefarmstead@gmail.com</a>{" "}
+				to learn more{" "}
+			</p>,
+		],
+	},
+	{
+		id: 5,
 		title: "I’m interested in teaching a handicraft. Can I partner with you?",
 		content: [
 			<p>
@@ -64,7 +81,7 @@ const workshopFaqs: Faq[] = [
 		],
 	},
 	{
-		id: 5,
+		id: 6,
 		title: "What are your plans for the future?",
 		content: [
 			<p>
