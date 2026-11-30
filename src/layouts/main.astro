@@ -2,6 +2,7 @@
 import { Nav } from "@/components/Nav.tsx";
 import "@/styles/global.css";
 import Banner from "@/assets/banner.webp";
+import { Image } from "astro:assets";
 
 const { title } = Astro.props;
 ---
@@ -16,7 +17,12 @@ const { title } = Astro.props;
 	<body class="flex flex-col h-screen">
 		<Nav client:load />
 
-		<img src={Banner.src} class="object-cover rounded-none h-75 w-full" />
+		<!-- <img src={Banner.src} class="object-cover rounded-none h-75 w-full" /> -->
+		<Image
+			src={Banner}
+			alt="Shire banner"
+			class="object-cover rounded-none h-75 w-full"
+		/>
 
 		<div class="py-4 typeset typeset-article flex-1">
 			<slot />
