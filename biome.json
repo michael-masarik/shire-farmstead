@@ -17,6 +17,6 @@
     }
   },
   "tailwind": {
-    "stylesheet": "./src/styles/globals.css"
+    "stylesheet": "./src/styles/global.css"
   }
 }

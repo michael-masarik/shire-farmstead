@@ -1,11 +1,11 @@
 import type React from "react";
+import { PLL } from "@/components/Buttons";
 import {
 	Accordion,
 	AccordionContent,
 	AccordionItem,
 	AccordionTrigger,
 } from "./ui/accordion";
-import { PLL } from "@/components/Buttons";
 
 interface Faq {
 	title: string;
@@ -19,7 +19,7 @@ const workshopFaqs: Faq[] = [
 		title: "What is Plumfield Living Books Library",
 		content: [
 			<p>Learn more about Plumfield Living Books Library</p>,
-			<div class="pb-4">
+			<div className="pb-4">
 				<PLL />
 			</div>,
 		],
@@ -42,7 +42,7 @@ const workshopFaqs: Faq[] = [
 				A wide range of tradition handcrafts for older learners as well as some
 				arts and crafts for younger learners. This includes:
 			</p>,
-			<ul class="list-disc">
+			<ul className="list-disc">
 				<li>Woodworking</li>
 				<li>Leatherworking</li>
 				<li>Wood Burning</li>
